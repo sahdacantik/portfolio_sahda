@@ -1,10 +1,10 @@
 ---
 title: Guestly
-tagline: Digital guest book system
+tagline: Digital guestbook system
 category: Frontend
 context: Internship · 2025
 featured: false
-order: 4
+order: 5
 role: System Analyst & Frontend Developer, responsible for requirement analysis and building the visitor registration and admin dashboard interfaces.
 stack: [Laravel, PHP, MySQL, HTML, CSS, JavaScript]
 cover: ../../assets/projects/guestly.png
@@ -20,4 +20,4 @@ outcome:
   - Streamlined visitor & schedule monitoring
 ---
 
-A digital guest book system for DPRD Kota Bogor Secretariat, replacing the manual visitor logbook to improve accuracy, speed, and security in visitor registration and monitoring.
+Developed a digital guestbook system to support visitor registration, data management, and administrative reporting.

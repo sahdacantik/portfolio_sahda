@@ -1,11 +1,11 @@
 ---
-title: Design System Implementation
-tagline: Figma design system to production UI on an enterprise web app
+title: AppVes
+tagline: Enterprise investment management application
 category: Frontend
 context: Internship · Ongoing
 featured: true
 order: 1
-role: Frontend Engineer Intern. Details of the product stay private; this page covers the engineering approach.
+role: Frontend Engineer Intern at Indonesia Re, translating Figma designs into CSS design tokens and reusable UI components.
 stack: [JSF 2.3, PrimeFaces, Facelets, CSS custom properties, jQuery, Figma]
 visual: components
 features:
@@ -19,4 +19,4 @@ outcome:
   - Hands-on experience shipping inside an established enterprise codebase
 ---
 
-Applying a design system from Figma to a server-rendered enterprise application. There is no SPA framework here, so consistency has to come from the fundamentals: CSS custom properties for the visual language, and composite components for the repeated parts of the UI.
+Contributing to the development of an enterprise web application by translating Figma designs into reusable UI components, CSS design tokens, and responsive interfaces using JSF and PrimeFaces.

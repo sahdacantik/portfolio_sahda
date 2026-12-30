@@ -3,7 +3,7 @@ title: SPKP & SPAK
 tagline: Web-based public service evaluation platform
 category: Frontend
 context: Internship · 2025
-order: 6
+order: 7
 role: System Analyst & Frontend Developer, responsible for requirement analysis and building the survey and dashboard interfaces.
 stack: [Laravel, PHP, MySQL, HTML, CSS, JavaScript]
 cover: ../../assets/projects/spkp-spak.png
@@ -19,4 +19,4 @@ outcome:
   - Supports data-driven decision-making
 ---
 
-A web-based platform digitizing the Public Service Satisfaction Survey (SPKP) and Anti-Corruption Perception Survey (SPAK) at the DPRD Secretariat, replacing manual processes to improve accuracy and transparency in public feedback collection.
+Developed web-based survey applications to support public service performance evaluation and satisfaction measurement.
