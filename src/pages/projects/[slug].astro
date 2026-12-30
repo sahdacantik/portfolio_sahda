@@ -3,6 +3,7 @@ import { getCollection, render } from 'astro:content';
 import type { CollectionEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import ProjectVisual from '../../components/ProjectVisual.astro';
+import LabeledText from '../../components/LabeledText.astro';
 import { url } from '../../data/site';
 
 export async function getStaticPaths() {
@@ -16,7 +17,7 @@ interface Props {
 
 const { project } = Astro.props;
 const { Content } = await render(project);
-const { title, tagline, category, context, role, stack, features, outcome, metrics, links } = project.data;
+const { title, tagline, category, context, role, roleItems, stack, stackGroups, features, outcome, metrics, links } = project.data;
 ---
 
 <Base title={title} description={`${title}: ${tagline}.`}>
@@ -50,12 +51,12 @@ const { title, tagline, category, context, role, stack, features, outcome, metri
       <div class="space-y-10">
         <section>
           <h2 class="font-mono text-sm text-accent">Overview</h2>
-          <div class="mt-3 text-pretty"><Content /></div>
+          <div class="mt-3 space-y-4 text-pretty"><Content /></div>
         </section>
         <section>
           <h2 class="font-mono text-sm text-accent">Features</h2>
           <ul class="mt-3 list-disc space-y-2 pl-5 marker:text-accent">
-            {features.map((feature) => <li>{feature}</li>)}
+            {features.map((feature) => <li><LabeledText text={feature} /></li>)}
           </ul>
         </section>
         {
@@ -70,16 +71,28 @@ const { title, tagline, category, context, role, stack, features, outcome, metri
         }
       </div>
 
-      <aside class="space-y-8 lg:sticky lg:top-24 lg:self-start">
+      <!-- A detailed sidebar can be taller than the screen, so only short ones stick. -->
+      <aside class:list={['space-y-8', !roleItems && !stackGroups && 'lg:sticky lg:top-24 lg:self-start']}>
         <section>
           <h2 class="font-mono text-sm text-accent">My role</h2>
           <p class="mt-3 text-sm text-pretty text-muted">{role}</p>
+          {roleItems && (
+            <ul class="mt-3 list-disc space-y-2 pl-5 text-sm text-pretty text-muted marker:text-accent">
+              {roleItems.map((item) => <li>{item}</li>)}
+            </ul>
+          )}
         </section>
         <section>
           <h2 class="font-mono text-sm text-accent">Tech stack</h2>
-          <ul class="mt-3 flex flex-wrap gap-1.5">
-            {stack.map((tech) => <li class="chip">{tech}</li>)}
-          </ul>
+          {stackGroups ? (
+            <ul class="mt-3 space-y-2 text-sm text-pretty text-muted">
+              {stackGroups.map((group) => <li><LabeledText text={group} /></li>)}
+            </ul>
+          ) : (
+            <ul class="mt-3 flex flex-wrap gap-1.5">
+              {stack.map((tech) => <li class="chip">{tech}</li>)}
+            </ul>
+          )}
         </section>
         {
           (links.live || links.repo) && (

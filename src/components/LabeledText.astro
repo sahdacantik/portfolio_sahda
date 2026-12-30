@@ -1,0 +1,10 @@
+---
+// Emphasizes the label in "Label: text". Text without a label renders as is.
+interface Props {
+  text: string;
+}
+
+const [, label, rest] = Astro.props.text.match(/^([^:]+:)( .*)$/) ?? [];
+---
+
+{label ? <><strong class="font-medium text-fg">{label}</strong>{rest}</> : Astro.props.text}

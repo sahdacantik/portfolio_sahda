@@ -7,7 +7,7 @@ interface Props {
 }
 
 const { project } = Astro.props;
-const { title, context } = project.data;
+const { title, context, summary } = project.data;
 ---
 
 <li data-reveal>
@@ -16,7 +16,7 @@ const { title, context } = project.data;
     class="group grid gap-1 border-b border-line py-4 transition-colors hover:border-accent md:grid-cols-[1fr_2.5fr_10rem] md:items-center md:gap-6"
   >
     <span class="font-medium">{title}</span>
-    <span class="text-sm text-pretty text-muted">{project.body}</span>
+    <span class="text-sm text-pretty text-muted">{summary ?? project.body}</span>
     <span class="font-mono text-xs text-muted md:text-right group-hover:text-accent">{context} <span aria-hidden="true">→</span></span>
   </a>
 </li>

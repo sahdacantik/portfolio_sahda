@@ -8,13 +8,18 @@ const projects = defineCollection({
     z.object({
       title: z.string(),
       tagline: z.string(),
+      // Shown on cards and lists instead of the full overview.
+      summary: z.string().optional(),
       category: z.enum(['Frontend', 'Full Stack', 'AI & Mobile']),
       context: z.string(),
       // Featured projects appear large on the home page, sorted by `order`.
       featured: z.boolean().default(false),
       order: z.number(),
       role: z.string(),
+      roleItems: z.array(z.string()).optional(),
       stack: z.array(z.string()),
+      // "Group: items" lines that replace the stack chips on the project page.
+      stackGroups: z.array(z.string()).optional(),
       features: z.array(z.string()),
       outcome: z.array(z.string()).default([]),
       metrics: z.array(z.object({ label: z.string(), value: z.string() })).optional(),
