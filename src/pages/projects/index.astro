@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../../layouts/Base.astro';
 import ProjectCard from '../../components/ProjectCard.astro';
 import ProjectFilter from '../../components/ProjectFilter';
+import { url } from '../../data/site';
 
 const projects = (await getCollection('projects')).sort((a, b) => a.data.order - b.data.order);
 const categories = [...new Set(projects.map((project) => project.data.category))];
@@ -10,9 +11,10 @@ const categories = [...new Set(projects.map((project) => project.data.category))
 
 <Base title="Projects" description="Frontend, full stack, and mobile projects by Sahda Rahani Susilawati.">
   <section class="py-14">
-    <p class="eyebrow">Projects</p>
+    <a href={url()} data-back class="btn"><span aria-hidden="true">←</span> Back</a>
+    <p class="eyebrow mt-8">Projects</p>
     <h1 class="mt-2 text-4xl font-semibold tracking-tight">All work</h1>
-    <p class="mt-4 max-w-xl text-muted">Turning ideas into digital solutions, from internship projects to my undergraduate thesis.</p>
+    <p class="mt-4 text-muted">Turning ideas into digital solutions, from internship projects to my undergraduate thesis.</p>
     <ProjectFilter client:load categories={categories}>
       <div class="grid gap-5 md:grid-cols-2">
         {
@@ -26,3 +28,12 @@ const categories = [...new Set(projects.map((project) => project.data.category))
     </ProjectFilter>
   </section>
 </Base>
+
+<script>
+  // Returns to the previous page of this site. Visitors who arrived from elsewhere follow the link to the home page.
+  document.querySelector('[data-back]')?.addEventListener('click', (event) => {
+    if (!document.referrer.startsWith(location.origin) || history.length < 2) return;
+    event.preventDefault();
+    history.back();
+  });
+</script>

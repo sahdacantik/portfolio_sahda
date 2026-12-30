@@ -1,7 +1,7 @@
 export const profile = {
   name: 'Sahda Rahani Susilawati',
   role: 'Frontend Engineer',
-  location: 'Bogor, Indonesia',
+  location: 'Jabodetabek, Indonesia',
   email: 'sahdarahani@gmail.com',
   phone: '0822-1308-1354',
   whatsapp: 'https://wa.me/6282213081354',
