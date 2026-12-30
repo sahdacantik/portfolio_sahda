@@ -4,7 +4,7 @@ tagline: Electronic document management system
 category: Frontend
 context: Web Application
 featured: true
-order: 4
+order: 2
 role: Frontend contributor. Worked on small parts of the interface, including the User Guide page and pagination.
 stack: [Next.js 16, React 19, TypeScript, Tailwind CSS 4, TanStack Query, React Hook Form, Zod, Radix UI, Tiptap, PDF.js, Mammoth, bpmn-js, Vitest, Playwright]
 visual: documents

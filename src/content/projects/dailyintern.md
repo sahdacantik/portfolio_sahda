@@ -3,7 +3,7 @@ title: DailyIntern
 tagline: Internship management system
 category: Full Stack
 context: Internship · 2025
-order: 2
+order: 3
 featured: true
 role: Full stack developer (UI/UX, frontend, backend, API integration, and deployment).
 stack: [Laravel, PHP, MySQL, HTML, CSS, JavaScript]
