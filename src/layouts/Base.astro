@@ -48,7 +48,8 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       Skip to content
     </a>
     <Header />
-    <main id="main" class="mx-auto w-full max-w-6xl flex-1 px-4 sm:px-6">
+    <!-- Page rhythm: 64px between sections, 32px between blocks, 20px between cards, 16px between text. -->
+    <main id="main" class="mx-auto w-full max-w-6xl flex-1 space-y-16 px-4 py-12 sm:px-6">
       <slot />
     </main>
     <Footer />
