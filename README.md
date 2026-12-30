@@ -1,6 +1,6 @@
 # Sahda Rahani Susilawati · Portfolio
 
-Personal portfolio built with Astro, TypeScript, and Tailwind CSS.
+Personal portfolio built with Astro, React, TypeScript, and Tailwind CSS.
 Live at [sahdacantik.github.io/portfolio_sahda](https://sahdacantik.github.io/portfolio_sahda/).
 
 ## Development
@@ -10,6 +10,13 @@ npm install
 npm run dev      # local dev server
 npm run build    # type-check and build to dist/
 ```
+
+## React components
+
+Pages are static Astro. Interactive parts are React islands in `src/components/*.tsx`, loaded with `client:load`:
+
+- `ThemeToggle.tsx`: light and dark theme button.
+- `ProjectFilter.tsx`: category filter on the projects page.
 
 ## Editing content
 
