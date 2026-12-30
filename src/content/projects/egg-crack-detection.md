@@ -1,6 +1,6 @@
 ---
 title: EggCheck
-tagline: Egg crack detection mobile app
+tagline: Egg crack detection mobile application
 category: AI & Mobile
 context: Undergraduate Thesis · 2026
 order: 3
@@ -26,4 +26,4 @@ outcome:
   - Combined ML and mobile development in one system
 ---
 
-A CNN-based mobile application that classifies whether a chicken egg is viable by analyzing its eggshell image. Built with MobileNetV2 via transfer learning and deployed as an offline Flutter app, designed to help farmers sort eggs more objectively without internet dependency.
+Developed a mobile application that uses image processing and a deep learning model to identify egg quality based on shell images.

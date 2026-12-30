@@ -20,4 +20,4 @@ outcome:
   - Easier monitoring and reporting
 ---
 
-A web-based system to manage the internship program, including registration, tracking, and reporting features.
+Developed a web-based internship management system to support internship administration, covering system analysis, database design, frontend and backend development, and deployment.

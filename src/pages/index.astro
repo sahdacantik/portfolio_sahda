@@ -21,10 +21,10 @@ const others = projects.filter((p) => !p.data.featured);
         Open to work · {profile.location}
       </p>
       <h1 class="mt-6 text-4xl font-semibold tracking-tight text-balance sm:text-5xl lg:text-6xl">
-        I turn design systems into <span class="text-accent">working interfaces.</span>
+        I turn design systems into <span class="text-accent">functional, <span class="whitespace-nowrap">user-friendly</span> interfaces.</span>
       </h1>
       <p class="mt-6 max-w-xl text-lg text-pretty text-muted">
-        I'm {profile.name}, a frontend engineer intern and Computer Science graduate who cares about the layer between Figma and production: tokens, components, and details.
+        I'm {profile.name}, a Frontend Engineer Intern and Computer Science graduate. I enjoy translating Figma designs into responsive web interfaces, building reusable UI components, and creating consistent user experiences through thoughtful implementation.
       </p>
       <div class="mt-8 flex flex-wrap gap-3">
         <a href="#work" class="btn btn-primary">View my work</a>
@@ -43,11 +43,11 @@ const others = projects.filter((p) => !p.data.featured);
 
   <section id="work" class="scroll-mt-20 py-12">
     <SectionHeading label="Selected work" title="Projects I'm proud of" />
-    <div class="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+    <div class="grid gap-5 md:grid-cols-2">
       {
         featured.map((project, index) => (
-          // An odd last card spans both columns on tablets so the grid has no gap.
-          <ProjectCard project={project} priority={index < 3} class={featured.length % 2 && index === featured.length - 1 ? 'md:max-lg:col-span-2 md:max-lg:[&>div:first-child]:aspect-[21/9]' : undefined} />
+          // An odd last card spans both columns so the grid has no gap.
+          <ProjectCard project={project} priority={index < 2} class={featured.length % 2 && index === featured.length - 1 ? 'md:col-span-2 md:[&>div:first-child]:aspect-[21/9]' : undefined} />
         ))
       }
     </div>

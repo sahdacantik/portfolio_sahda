@@ -27,10 +27,10 @@ export const nav = [
 export const experience = [
   {
     role: 'Frontend Engineer Intern',
-    org: 'Current internship',
+    org: 'Indonesia Re',
     period: 'Present',
     summary:
-      'Working on an enterprise web application: implementing a Figma design system as CSS tokens and building reusable UI components on a server-rendered stack.',
+      'Contributing to AppVes, an enterprise investment management application. Working on frontend implementation by translating Figma designs into CSS design tokens and reusable UI components, while enhancing application interfaces on a server-rendered JSF and PrimeFaces stack.',
     tags: ['JSF', 'PrimeFaces', 'CSS tokens', 'Figma', 'jQuery'],
     project: 'design-system-implementation',
   },
@@ -39,7 +39,7 @@ export const experience = [
     org: 'DPRD Kota Bogor',
     period: 'Jul 2025 – Sep 2025',
     summary:
-      'Developed web-based information systems for the secretariat, including a digital guest book, a public service survey platform, and an internship management system.',
+      'Developed web-based information systems to support administrative operations, including a digital guestbook, public service survey platform, and internship management system.',
     tags: ['Laravel', 'PHP', 'MySQL', 'JavaScript'],
     project: 'guestly',
   },
@@ -48,13 +48,13 @@ export const experience = [
     org: 'Universitas Pakuan',
     period: 'Mar 2024 – Jul 2026',
     summary:
-      'Assisted laboratory-based learning and guided students in implementing and troubleshooting technical coursework.',
+      'Assisted laboratory sessions and guided students in implementing and troubleshooting coursework across various Computer Science subjects.',
     tags: ['Operating Systems', 'Cloud Computing', 'Network Security', 'Digital Systems', 'Microprocessors'],
   },
 ];
 
 export const skills = [
-  { group: 'Frontend', items: ['TypeScript', 'JavaScript', 'HTML', 'CSS', 'Tailwind CSS', 'Astro', 'JSF', 'PrimeFaces', 'jQuery'] },
+  { group: 'Frontend', items: ['TypeScript', 'JavaScript', 'HTML', 'CSS', 'Tailwind CSS', 'React', 'Next.js', 'Astro', 'JSF', 'PrimeFaces', 'jQuery'] },
   { group: 'Design', items: ['Figma', 'Design tokens', 'UI/UX'] },
   { group: 'Mobile', items: ['Flutter', 'Dart'] },
   { group: 'Backend', items: ['PHP', 'Laravel', 'Python', 'Flask', 'MySQL'] },
