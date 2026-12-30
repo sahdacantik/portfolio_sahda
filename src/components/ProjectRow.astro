@@ -10,7 +10,7 @@ const { project } = Astro.props;
 const { title, tagline, context, stack } = project.data;
 ---
 
-<li>
+<li data-reveal>
   <a
     href={url(`projects/${project.id}/`)}
     class="group grid gap-1 border-b border-line py-4 transition-colors hover:border-accent md:grid-cols-[1fr_1.4fr_auto] md:items-center md:gap-6"

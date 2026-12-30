@@ -16,7 +16,9 @@ npm run build    # type-check and build to dist/
 Pages are static Astro. Interactive parts are React islands in `src/components/*.tsx`, loaded with `client:load`:
 
 - `ThemeToggle.tsx`: light and dark theme button.
-- `ProjectFilter.tsx`: category filter on the projects page.
+- `ProjectFilter.tsx`: category filter on the projects page, animated with Motion.
+
+Scroll animations use GSAP: add `data-reveal` to an element on a page that imports `src/scripts/reveal.ts`.
 
 ## Editing content
 

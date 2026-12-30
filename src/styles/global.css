@@ -53,6 +53,8 @@
   html {
     scroll-behavior: smooth;
     scroll-padding-top: 5rem;
+    /* Keeps focused elements clear of the sticky footer. */
+    scroll-padding-bottom: 5rem;
   }
 
   body {
