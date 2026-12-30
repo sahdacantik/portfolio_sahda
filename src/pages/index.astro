@@ -63,7 +63,7 @@ const others = projects.filter((p) => !p.data.featured);
     <ol class="space-y-4">
       {
         experience.map((item) => (
-          <li class="card grid gap-3 p-5 md:grid-cols-[11rem_1fr] md:gap-6 sm:p-6">
+          <li data-reveal class="card grid gap-3 p-5 md:grid-cols-[11rem_1fr] md:gap-6 sm:p-6">
             <p class="font-mono text-xs text-muted md:pt-1.5">{item.period}</p>
             <div>
               <h3 class="font-semibold">
@@ -87,7 +87,7 @@ const others = projects.filter((p) => !p.data.featured);
 
   <section id="skills" class="scroll-mt-20 py-12">
     <SectionHeading label="Skills" title="What I work with" />
-    <dl class="card divide-y divide-line">
+    <dl data-reveal class="card divide-y divide-line">
       {
         skills.map((skill) => (
           <div class="grid gap-2 p-4 sm:grid-cols-[8rem_1fr] sm:items-center sm:gap-6 sm:px-6">
@@ -106,7 +106,7 @@ const others = projects.filter((p) => !p.data.featured);
   </section>
 
   <section id="contact" class="scroll-mt-20 py-12">
-    <div class="card p-6 sm:p-10">
+    <div data-reveal class="card p-6 sm:p-10">
       <div>
         <p class="eyebrow">Contact</p>
         <h2 class="mt-2 text-2xl font-semibold tracking-tight text-balance sm:text-3xl">Interested in working together? Let's connect!</h2>
@@ -129,3 +129,7 @@ const others = projects.filter((p) => !p.data.featured);
     </div>
   </section>
 </Base>
+
+<script>
+  import '../scripts/reveal';
+</script>
